@@ -1,0 +1,32 @@
+[
+  {
+    "company_name": "Skyline Logistics",
+    "company_address": "12 Industrial Way, Berlin",
+    "yearly_revenue": "12.50",
+    "is_hiring": true
+  },
+  {
+    "company_name": "CyberNode Systems",
+    "company_address": "Tech Plaza 1, San Francisco",
+    "yearly_revenue": "45.80",
+    "is_hiring": true
+  },
+  {
+    "company_name": "Deutsch-Bridge Academy",
+    "company_address": "Königsallee 45, Düsseldorf",
+    "yearly_revenue": "2.10",
+    "is_hiring": false
+  },
+  {
+    "company_name": "GreenFlow Automation",
+    "company_address": "Green Garden 8, London",
+    "yearly_revenue": "0.95",
+    "is_hiring": true
+  },
+  {
+    "company_name": "OmniVect AI",
+    "company_address": "Innovation Lab 4, Austin",
+    "yearly_revenue": "7.30",
+    "is_hiring": false
+  }
+]
